@@ -43,7 +43,7 @@ function App() {
     () => [
       {
         header: 'Powerful live performance',
-        text: 'Elys Sorel brought deep emotion and energy on stage. The audience was fully engaged from start to finish.',
+        text: 'Lys Sorel brought deep emotion and energy on stage. The audience was fully engaged from start to finish.',
         name: 'Private Client',
         location: 'London, UK',
       },
@@ -379,7 +379,7 @@ function App() {
         >
           <img
             src={LOGO_SRC}
-            alt="Elys Sorel logo"
+            alt="Lys Sorel logo"
             className="nav__logo"
             id="logo"
             data-version-number="3.0"
@@ -416,7 +416,7 @@ function App() {
 
         <div className="header__title">
           <h1>
-            Live music by <span className="highlight">Elys Sorel</span>
+            Live music by <span className="highlight">Lys Sorel</span>
             <br />
             with soul and intention
           </h1>
@@ -621,7 +621,7 @@ function App() {
 
       <section className="section section--sign-up">
         <div className="section__title">
-          <h3 className="section__header">Ready to book Elys Sorel? Share your event or music project details.</h3>
+          <h3 className="section__header">Ready to book Lys Sorel? Share your event or music project details.</h3>
         </div>
         <button className="btn btn--show-modal" onClick={openModal}>
           Book now
@@ -672,7 +672,7 @@ function App() {
         </button>
 
         <h2 className="modal__header">
-          Book Elys Sorel <br />
+          Book Lys Sorel <br />
           in just <span className="highlight">10 seconds</span>
         </h2>
 
@@ -716,7 +716,7 @@ function App() {
             required
           />
 
-          <input type="hidden" name="_subject" value="New booking enquiry - Elys Sorel" />
+          <input type="hidden" name="_subject" value="New booking enquiry - Lys Sorel" />
           <input type="text" name="_gotcha" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
 
           <button className="btn" type="submit" disabled={isSubmitting}>
